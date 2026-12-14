@@ -1,4 +1,1 @@
-
-Probably meant to be studying
-
-Probably doing something other than that
+I have moved to [Codeberg](https://codeberg.org/Sebagabones) - you are probably looking for that!
